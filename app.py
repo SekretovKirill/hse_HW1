@@ -35,7 +35,7 @@ def prepare_features(df):
     return df_proc
 
 # --- Загрузка CSV для EDA и прогноза ---
-st.header("Exploratory Data Analysis (EDA) и прогноз")
+st.header("EDA и прогноз")
 
 uploaded_file = st.file_uploader("Загрузите CSV для анализа и прогноза", type=["csv"])
 

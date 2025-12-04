@@ -1,3 +1,5 @@
 .venv
 __pycache__
 data.py
+test_cars.csv
+test_full_cars.csv
